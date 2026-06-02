@@ -66,3 +66,63 @@ Event bắt đầu từ #btn, rồi bubble lên #inner, rồi lên #outer — đ
 Khi uncomment e.stopPropagation():
 BUTTON
 Chỉ in "BUTTON" rồi dừng. stopPropagation() chặn event không cho nổi lên các phần tử cha nữa.
+Câu C1.
+Lỗi 1.
+// Sai
+document.querySelector("#decrementBtn").addEventListener("onclick", function()
+
+// Đúng
+document.querySelector("#decrementBtn").addEventListener("click", function())
+Lỗi 2
+// Sai
+countDisplay = count;
+
+// Đúng
+countDisplay.textContent = count;
+Lỗi 3.
+// Sai
+historyList.innerHTML = null;
+
+// Đúng
+historyList.innerHTML = "";
+Lỗi 4.
+// Sai
+item.remove;
+
+// Đúng
+item.remove();
+Lỗi 5.
+// Sai
+count = localStorage.getItem("count");
+
+// Đúng
+count = Number(localStorage.getItem("count")) || 0;
+Lỗi 6.
+// Sai
+window.addEventListener("load", () => {
+    count = localStorage.getItem("count");
+    countDisplay.textContent = count;
+});
+
+// Đúng
+window.addEventListener("load", () => {
+    count = Number(localStorage.getItem("count")) || 0;
+    countDisplay.textContent = count;
+    historyList.innerHTML = localStorage.getItem("history") || "";
+});
+Lỗi 7.
+// Sai
+countDisplay.innerHTML = count;
+
+// Đúng
+countDisplay.textContent = count;
+Lỗi 8.
+// Thiếu
+historyList.innerHTML = localStorage.getItem("history") || "";
+Lỗi 9.
+// Thiếu sau khi load history
+historyList.querySelectorAll("li").forEach(item => {
+    item.addEventListener("click", function () {
+        deleteHistory(this);
+    });
+});
