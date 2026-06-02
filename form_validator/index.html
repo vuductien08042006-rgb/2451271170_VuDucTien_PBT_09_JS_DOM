@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Đăng Ký</h2>
+
+    <form id="registerForm">
+
+        <input type="text" id="name" placeholder="Họ tên">
+        <span id="nameStatus"></span>
+
+        <input type="text" id="email" placeholder="Email">
+        <small id="emailError"></small>
+
+        <input type="password" id="password" placeholder="Password">
+
+        <div class="progress">
+            <div id="strengthBar"></div>
+        </div>
+
+        <small id="strengthText"></small>
+
+        <input type="password" id="confirmPassword" placeholder="Nhập lại password">
+        <small id="confirmError"></small>
+
+        <input type="text" id="phone" placeholder="Số điện thoại">
+
+        <button id="submitBtn" disabled>
+            Đăng Ký
+        </button>
+
+    </form>
+
+</div>
+
+<div id="modal" class="modal"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
