@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="gallery">
+    <img id="mainImage" src="https://picsum.photos/id/1015/600/400" alt="Gallery Image">
+
+    <div class="info">
+        ← → : Chuyển ảnh |
+        1-9 : Chọn ảnh |
+        Space : Play/Pause |
+        Esc : Đóng modal |
+        Ctrl+K : Command Palette
+    </div>
+</div>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <img id="modalImage" src="">
+    </div>
+</div>
+
+<div id="palette" class="palette">
+    <div class="palette-box">
+        <input
+            type="text"
+            id="commandInput"
+            placeholder="Type a command..."
+            aria-label="Command Search">
+
+        <ul id="commandList"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
