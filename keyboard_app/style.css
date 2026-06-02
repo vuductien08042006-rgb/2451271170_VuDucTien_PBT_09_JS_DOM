@@ -10,14 +10,36 @@ body{
     padding:20px;
 }
 
-.gallery img{
-    width:600px;
+#mainImage{
+    width:700px;
     max-width:100%;
     cursor:pointer;
+    margin:20px 0;
 }
 
-.info{
-    margin-top:15px;
+#counter{
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+#thumbnails{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.thumbnail{
+    width:80px;
+    height:60px;
+    object-fit:cover;
+    cursor:pointer;
+    border:3px solid transparent;
+}
+
+.active{
+    border-color:red;
 }
 
 .modal{
@@ -30,7 +52,7 @@ body{
 }
 
 .modal-content img{
-    width:700px;
+    width:800px;
     max-width:90%;
 }
 
@@ -45,8 +67,8 @@ body{
 }
 
 .palette-box{
-    background:white;
     width:500px;
+    background:white;
     padding:20px;
 }
 
@@ -55,15 +77,11 @@ body{
     padding:10px;
 }
 
-.palette-box ul{
-    list-style:none;
-    text-align:left;
-    margin-top:10px;
-}
-
 .palette-box li{
+    list-style:none;
     padding:10px;
     cursor:pointer;
+    text-align:left;
 }
 
 .palette-box li:hover{
@@ -71,5 +89,6 @@ body{
 }
 
 :focus{
-    outline:3px solid blue;
+    outline:4px solid red;
+    outline-offset:4px;
 }
